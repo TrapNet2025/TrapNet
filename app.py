@@ -1,8 +1,8 @@
 import streamlit as st
 from hybrid_analyzer import analyze_hybrid
 
-st.set_page_config(page_title="TrapNet - Definitive Edition", page_icon="✅")
-st.title("✅ TrapNet: Definitive Edition")
+st.set_page_config(page_title="TrapNet - Hybrid Analyzer", page_icon="🕸️")
+st.title("🕸  TrapNet: Hybrid Analyzer")
 st.write("This definitive version uses a **Rules-First** engine for a single, reliable verdict.")
 
 user_input = st.text_area("Enter text to analyze:", height=200, placeholder="Paste message here...")

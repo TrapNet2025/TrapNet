@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🛡️ TrapNet: Romance Scam Detector MVP
 
 This project is a simple but powerful tool to detect potential romance and confidence scams in text messages. It analyzes text for common scam tactics and calculates a risk score.
@@ -29,3 +30,7 @@ TrapNet uses a two-layer detection engine:
 - `analyzer.py`: The core analysis engine that contains all the detection logic.
 - `scam_phrases.txt`: The database of known scam phrases.
 - `requirements.txt`: A list of the Python libraries needed to run the project.
+=======
+# TrapNet
+coordinated honey trapping detection
+>>>>>>> 7923d0591e4b57cee5609b57c7fbf0f669667887
